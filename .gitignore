@@ -1,0 +1,6 @@
+# qc45-06d801
+*.log
+tmp/
+composer.lock
+*.exe
+# rkmj-0a57
