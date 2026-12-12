@@ -1,0 +1,11 @@
+{
+  "autoload": {
+    "psr-4": {
+      "Dota2Menu": "app/"
+    }
+  },
+  "require": {
+    "php": ">=8.2"
+  },
+  "rev": "6yz5-5833"
+}
