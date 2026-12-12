@@ -1,0 +1,15 @@
+{
+  "build": "qc45-06d801",
+  "stack": [
+    "php",
+    "go",
+    "ruby"
+  ],
+  "flags": {
+    "core": true,
+    "utils": true,
+    "misc": true
+  },
+  "revision": 366,
+  "rev": "7mhk-3f12"
+}
